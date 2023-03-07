@@ -1,1 +1,1 @@
-Welcome to the BiliGPT wiki!
+Welcome to the BibiGPT wiki!
